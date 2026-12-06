@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- A rejected access token no longer leaves an account dark: the pool spends one forced token refresh when the upstream answers 401/403 and then retries the same attempt, so the quota read, the daily check-in and a chat turn all recover on their own instead of showing no credits until someone runs `workbuddy_account action="refresh"`. A chat retry reuses the same account, so the session lock and its prompt cache stay intact.
+
 ## 0.1.0
 
 First public release: one DSH plugin that signs in with WorkBuddy (Tencent CodeBuddy) accounts and serves them as models.

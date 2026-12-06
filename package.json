@@ -1,6 +1,6 @@
 {
   "name": "dsh-workbuddy-switch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "WorkBuddy (Tencent CodeBuddy) model provider for DeepSeek Harness: multi-account token login, credit-first account pool, quota and daily check-in display, streaming chat completions, image input. Unofficial — not affiliated with, endorsed by, or authorised by Tencent.",
   "type": "module",
   "main": "lib/index.js",
